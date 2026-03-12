@@ -1,0 +1,13 @@
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+settings.local.toml
+outputs/
+examples/outputs/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

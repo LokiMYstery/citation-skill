@@ -1,0 +1,3 @@
+Smith, J., Doe, A.
+Attention Is All You Need
+NeurIPS 2017

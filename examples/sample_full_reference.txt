@@ -1,0 +1,1 @@
+[1] Vaswani, A., Shazeer, N., Parmar, N., et al. Attention Is All You Need. NeurIPS 2017. doi:10.5555/example
